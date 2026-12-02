@@ -1,5 +1,10 @@
 #import "../lib.typ": sc
 
+= Mirror Voting, 21 #sc[Va. L. \& Bus. Rev.] \_\_ (forthcoming 2027), with Robert E. Bishop and Frank Partnoy (#link("https://www.ecgi.global/sites/default/files/2026-09/law-940-2026_mirror_voting.pdf")[ECGI])
+- Policy: Cited in SEC's #link("https://www.sec.gov/files/rules/other/2026/ia-7041.pdf")[Supplement to Commission Guidance Regarding Proxy Voting Responsibilities of Investment Advisers] (2026).
+- Covered in #link("https://clsbluesky.law.columbia.edu/2026/06/17/mirror-voting/")[Columbia Blue Sky Blog], #link("https://www.gladstoneplace.com/news/mirror-mirror-on-the-wall-should-the-market-vote-for-us-all/")[Gladstone Place Partners], and #link("https://www.capitolaccountdc.com/")[Capitol Account].
+- Presented at Columbia Milstein Center The Law and Economics of "Mirror Voting" Conference (2026), #link("https://www.sec.gov/about/advisory-committees/investor-advisory-committee/iac060426-agenda")[SEC Investor Advisory Committee] (2026\*).
+
 = Other People's Votes: The Law and Economics of Proxy Advice, 115 #sc[Geo. L.J.] \_\_ (forthcoming 2026), with Jonathon Zytnick and Nadya Malenko (#link("https://ssrn.com/abstract=6798600")[SSRN])
 - Presented at Emory Carney Center Business Law Workshop (2026), Columbia Milstein Center The Law and Economics of "Mirror Voting" Conference (2026).
 

@@ -7,10 +7,6 @@
 - Presented at American Law and Economics Association (2023) Junior Scholars Featured Papers Panel, NYU Law Institute for Corporate Governance Spring Roundtable (2023\*), Clemson ESG Conference (2024\*), UT Austin Business Law & Economics Workshop (2024), Northern Finance Association (2024\*), PRI Academic Network Conference (2024\*), CELS (2024), AFA (2025\*), Tulane Corporate and Securities Roundtable (2025), Toronto Corporate Governance Academic Forum (2025), Columbia Milstein Center The Law and Economics of "Mirror Voting" Conference (2026).
 - Previously circulated under the working title #link("./papers/20230301 HMZ IID.pdf")["Institutional Investor Deliberation"]
 
-= Mirror Voting, with Robert E. Bishop and Frank Partnoy
-- Covered in #link("https://clsbluesky.law.columbia.edu/2026/06/17/mirror-voting/")[Columbia Blue Sky Blog], #link("https://www.gladstoneplace.com/news/mirror-mirror-on-the-wall-should-the-market-vote-for-us-all/")[Gladstone Place Partners], and #link("https://www.capitolaccountdc.com/")[Capitol Account].
-- Presented at Columbia Milstein Center The Law and Economics of "Mirror Voting" Conference (2026), #link("https://www.sec.gov/about/advisory-committees/investor-advisory-committee/iac060426-agenda")[SEC Investor Advisory Committee] (2026\*).
-
 = Competition for Retail Order Flow and Market Quality, with Dermot Murphy (#link("https://ssrn.com/abstract=4070056")[SSRN])
 - Policy: Cited in SEC's #link("https://www.sec.gov/rules/proposed/2022/34-96495.pdf")[Proposed Rule on Order Competition].
 - Presented at Microstructure Exchange (2022\*), UBC Summer Finance Conference (2023\*).
